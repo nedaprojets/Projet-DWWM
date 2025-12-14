@@ -1,0 +1,210 @@
+.allbody{
+    background-color:rgba(208, 209, 216, 0.658);
+    position: relative;
+    background-size: cover;
+}
+.logo{
+    margin-top: 0px;
+    
+}
+
+.header2{
+    background-image:url('../img/sky4.webp');
+    font-family: 'MuseoModerno', cursive;
+    position: relative;
+    background-size: cover;
+    background-repeat: no-repeat;
+    margin-bottom: 21vh;
+
+}
+a:hover{
+        
+    text-decoration: none;
+    
+}
+
+.myrow:hover{
+    background-color: rgba(105, 97, 97, 0.479);
+    cursor: pointer;
+}
+li>a:hover{
+    color: rgba(212, 9, 9, 0.479);
+}
+
+li{
+    list-style: none;
+}
+
+.mysidebar{
+    font-family: 'MuseoModerno', cursive;
+    color:white;
+    
+    position: sticky;
+    overflow-x: hidden;
+    overflow-y: auto;
+    flex-wrap: wrap;
+    font-size:small;
+    
+}
+
+@-moz-document url-prefix(){
+    @media (max-width: 768px) {
+        .mysidebar { display: none; }  /* hide it on small screens */
+        #myheader{ display: none; }  /* hide it on small screens */
+        .tshirt{ display: none; }
+        #menumobile{display: block;}
+        #tshirt{display: block;}
+        .footermobile {display: block;}
+        .footermobile2 {display: block;}
+        .footernormal{ display: none; }
+        .footernormal1{ display: none; }
+       
+      }
+    
+      @media (min-width: 769px)  {
+        #menumobile{ display: none; }   /* hide it on larg screens */
+        #menulist{ display: none; } 
+        .tshirt{ display: block; } 
+        #tshirt{display: none;}
+        .footermobile {display: none;}
+        .footermobile2 {display: none;}
+        .footernormal{ display: block; }
+        .footernormal1{ display: block; }
+    
+        
+    
+      }
+
+}
+
+@media (max-width: 768px) {
+    .mysidebar { display: none; }  /* hide it on small screens */
+    #myheader{ display: none; }  /* hide it on small screens */
+    .tshirt{ display: none; }
+    #menumobile{display: block;}
+    #tshirt{display: block;}
+    .footermobile {display: block;}
+    .footermobile2 {display: block;}
+    .footernormal{ display: none; }
+    .footernormal1{ display: none; }
+   
+  }
+
+  @media (min-width: 769px)  {
+    #menumobile{ display: none; }   /* hide it on larg screens */
+    #menulist{ display: none; } 
+    .tshirt{ display: block; } 
+    #tshirt{display: none;}
+    .footermobile {display: none;}
+    .footermobile2 {display: none;}
+    .footernormal{ display: block; }
+    .footernormal1{ display: block; }
+
+    
+
+  }
+
+
+.ulmob a{ 
+    color:orange;
+    text-align: center;
+    font-weight: bold;
+   
+}
+.limob:hover{
+    color: rgb(231, 229, 226); 
+
+}
+/* page connexion */
+
+.tshirt{
+    transform: rotate(-10deg);
+    margin-top: 20vh;
+    margin-left: 5vw;
+    width:30vw;
+    height:50vh;
+
+}
+
+#tshirt{
+    width:60vw;
+    height:30vh;
+    padding-top: 5vh;
+    margin-left: 10vw;
+}
+.checkout{
+    /* opacity:50%; */
+    margin-top:8vh;
+    background-color: rgba(124, 124, 119, 0.308);
+    color:black;
+    
+}
+
+
+/* .main{
+    overflow-y: auto;
+    height:80vh;
+
+}
+#menulist{
+    overflow-y: auto;
+    height:80vh;
+} */
+.inscription{
+    background-color: rgba(128, 128, 128, 0.274);
+}
+
+
+/* footer */
+
+
+
+
+/* detail */
+
+.coloris{
+    width:5vw;
+    height:5vh;
+    background-color: #cc3e3e;
+    border-radius:50%;
+    
+}
+.taille:visited{
+    background-color: black;
+    color: white;
+}
+.taille{
+    cursor: pointer;
+}
+
+/* footer */
+
+#upb {
+    display: inline-block;
+    width: 40px;
+    height: 40px;
+    text-align: center;
+    margin: 30px;
+    position: fixed;
+    bottom: 15%;
+    right: 1%;
+    transition:  .3s;
+    z-index: 1000;
+    border-radius: 50%;
+    
+  }
+  #upb:hover {
+    cursor: pointer;
+   
+  }
+  
+
+  /* page detail */
+
+  .tailleform{
+      width:10px;
+      height:10px;
+      background-color: blueviolet;
+  }
+
+  
